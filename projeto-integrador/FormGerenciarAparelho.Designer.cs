@@ -41,17 +41,13 @@
             this.txtModelo = new System.Windows.Forms.TextBox();
             this.cbEstado = new System.Windows.Forms.ComboBox();
             this.label2 = new System.Windows.Forms.Label();
-            this.lblAnexarFoto = new System.Windows.Forms.Label();
-            this.btnAnexarFoto = new System.Windows.Forms.Button();
             this.label4 = new System.Windows.Forms.Label();
             this.lblDescriçãoDoProblema = new System.Windows.Forms.Label();
             this.txtDescriçãoDoProblema = new System.Windows.Forms.TextBox();
             this.btnCadastrarAparelho = new System.Windows.Forms.Button();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.dtpDataEntrada = new System.Windows.Forms.DateTimePicker();
             this.btnFechar = new System.Windows.Forms.Button();
             this.cbClientes = new System.Windows.Forms.ComboBox();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
             // lblTitulo
@@ -188,7 +184,7 @@
             "Consertado"});
             this.cbEstado.Location = new System.Drawing.Point(21, 330);
             this.cbEstado.Name = "cbEstado";
-            this.cbEstado.Size = new System.Drawing.Size(191, 29);
+            this.cbEstado.Size = new System.Drawing.Size(398, 29);
             this.cbEstado.TabIndex = 32;
             this.cbEstado.Text = "Selecione";
             // 
@@ -202,32 +198,6 @@
             this.label2.Size = new System.Drawing.Size(49, 17);
             this.label2.TabIndex = 33;
             this.label2.Text = "Estado";
-            // 
-            // lblAnexarFoto
-            // 
-            this.lblAnexarFoto.AutoSize = true;
-            this.lblAnexarFoto.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblAnexarFoto.ForeColor = System.Drawing.Color.White;
-            this.lblAnexarFoto.Location = new System.Drawing.Point(306, 336);
-            this.lblAnexarFoto.Name = "lblAnexarFoto";
-            this.lblAnexarFoto.Size = new System.Drawing.Size(83, 17);
-            this.lblAnexarFoto.TabIndex = 34;
-            this.lblAnexarFoto.Text = "Anexar Foto";
-            // 
-            // btnAnexarFoto
-            // 
-            this.btnAnexarFoto.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.btnAnexarFoto.FlatAppearance.BorderSize = 0;
-            this.btnAnexarFoto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnAnexarFoto.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.btnAnexarFoto.Image = ((System.Drawing.Image)(resources.GetObject("btnAnexarFoto.Image")));
-            this.btnAnexarFoto.ImageAlign = System.Drawing.ContentAlignment.TopLeft;
-            this.btnAnexarFoto.Location = new System.Drawing.Point(327, 364);
-            this.btnAnexarFoto.Name = "btnAnexarFoto";
-            this.btnAnexarFoto.Size = new System.Drawing.Size(45, 38);
-            this.btnAnexarFoto.TabIndex = 35;
-            this.btnAnexarFoto.UseVisualStyleBackColor = true;
-            this.btnAnexarFoto.Click += new System.EventHandler(this.btnAnexarFoto_Click);
             // 
             // label4
             // 
@@ -276,14 +246,6 @@
             this.btnCadastrarAparelho.UseVisualStyleBackColor = false;
             this.btnCadastrarAparelho.Click += new System.EventHandler(this.btnCadastrar_Click);
             // 
-            // pictureBox1
-            // 
-            this.pictureBox1.Location = new System.Drawing.Point(327, 364);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(45, 38);
-            this.pictureBox1.TabIndex = 41;
-            this.pictureBox1.TabStop = false;
-            // 
             // dtpDataEntrada
             // 
             this.dtpDataEntrada.CalendarMonthBackground = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(207)))), ((int)(((byte)(207)))));
@@ -292,7 +254,7 @@
             this.dtpDataEntrada.Format = System.Windows.Forms.DateTimePickerFormat.Short;
             this.dtpDataEntrada.Location = new System.Drawing.Point(21, 405);
             this.dtpDataEntrada.Name = "dtpDataEntrada";
-            this.dtpDataEntrada.Size = new System.Drawing.Size(214, 29);
+            this.dtpDataEntrada.Size = new System.Drawing.Size(398, 29);
             this.dtpDataEntrada.TabIndex = 42;
             // 
             // btnFechar
@@ -330,13 +292,10 @@
             this.Controls.Add(this.cbClientes);
             this.Controls.Add(this.btnFechar);
             this.Controls.Add(this.dtpDataEntrada);
-            this.Controls.Add(this.btnAnexarFoto);
-            this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.btnCadastrarAparelho);
             this.Controls.Add(this.txtDescriçãoDoProblema);
             this.Controls.Add(this.lblDescriçãoDoProblema);
             this.Controls.Add(this.label4);
-            this.Controls.Add(this.lblAnexarFoto);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.cbEstado);
             this.Controls.Add(this.txtModelo);
@@ -354,7 +313,6 @@
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Cadastrar Aparelho";
             this.Load += new System.EventHandler(this.FormGerenciarAparelho_Load);
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -374,13 +332,10 @@
         private System.Windows.Forms.TextBox txtModelo;
         private System.Windows.Forms.ComboBox cbEstado;
         private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Label lblAnexarFoto;
-        private System.Windows.Forms.Button btnAnexarFoto;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label lblDescriçãoDoProblema;
         private System.Windows.Forms.TextBox txtDescriçãoDoProblema;
         private System.Windows.Forms.Button btnCadastrarAparelho;
-        private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.DateTimePicker dtpDataEntrada;
         private System.Windows.Forms.Button btnFechar;
         private System.Windows.Forms.ComboBox cbClientes;

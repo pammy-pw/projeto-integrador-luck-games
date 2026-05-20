@@ -118,15 +118,6 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
-  <data name="btnAnexarFoto.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAMxJREFUSEvt
-        kyESwjAQRSuRPUolEgc36DVwSGQlEskxkBwBiUQiK5GPSSfNbH/TkhnqyJtZsfm7P5lsUhSZ/wVYATVw
-        TIgDsFGPKEDJb0xvBFRSfImcNhYN8DJ9pXp3mIJGtRSAs+9/q+bEqxdvZu1hNp3F9AzygArAPXQnMOUT
-        UEHzFICTb2tVGxn2ub86HaqGG3JresZDNgU7n+uLSqVS7w5g3VeYNffZ9pETa7iPth06RgCe5iS16osg
-        mySjPrP4+7dD+4p6ZDLL8QFy2pldPW36bAAAAABJRU5ErkJggg==
-</value>
-  </data>
   <data name="btnFechar.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAHpJREFUSEvt
