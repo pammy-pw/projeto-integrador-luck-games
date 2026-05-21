@@ -230,8 +230,7 @@ namespace projeto_integrador
             panel4.Region = Region.FromHrgn(CreateRoundRectRgn(0, 0, panel4.Width,
               panel4.Height, 25, 25));
 
-            btnAtualizar.Region = Region.FromHrgn(CreateRoundRectRgn(0, 0, btnAtualizar.Width,
-              btnAtualizar.Height, 25, 25));
+          
 
             CarregarGraficoLucro();
 

@@ -62,19 +62,7 @@ namespace projeto_integrador
             dtpDataEntrada.Value = DateTime.Now;
         }
 
-        private void btnAnexarFoto_Click(object sender, EventArgs e)
-        {
-            OpenFileDialog dialog = new OpenFileDialog
-            {
-                Title = "Selecionar imagem",
-                Filter = "Imagens (*.jpg;*.jpeg;*.png)|*.jpg;*.jpeg;*.png"
-            };
 
-            if (dialog.ShowDialog() == DialogResult.OK)
-            {
-                pictureBox1.Image = Image.FromFile(dialog.FileName);
-            }
-        }
 
         private void btnCadastrar_Click(object sender, EventArgs e)
         {
@@ -108,21 +96,6 @@ namespace projeto_integrador
                 return;
             }
 
-            if (pictureBox1.Image == null)
-            {
-                MessageBox.Show("Anexe uma foto do aparelho!");
-                return;
-            }
-
-            // SALVAR IMAGEM
-            string pasta = @"C:\AparelhosImagens\";
-
-            if (!Directory.Exists(pasta))
-                Directory.CreateDirectory(pasta);
-
-            string caminhoImagem = Path.Combine(pasta, Guid.NewGuid() + ".jpg");
-
-            pictureBox1.Image.Save(caminhoImagem, System.Drawing.Imaging.ImageFormat.Jpeg);
 
 
             // (Aqui futuramente entra o banco de dados)
@@ -228,7 +201,6 @@ namespace projeto_integrador
 
             dtpDataEntrada.Value = DateTime.Now;
 
-            pictureBox1.Image = null;
         }
 
         private void CarregarCombo()
